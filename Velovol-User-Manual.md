@@ -2,6 +2,11 @@
 
 Complete guide for Server Setup, Client Usage, and Admin Workflows.
 
+```
+default user: root
+default password: password
+```
+
 ## 1. Server Setup
 
 ### 1.1 System Requirements
